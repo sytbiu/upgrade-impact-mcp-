@@ -1,6 +1,8 @@
 # upgrade-impact-mcp
 
-[![CI](https://github.com/sytbiu/upgrade-impact-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/sytbiu/upgrade-impact-mcp/actions/workflows/ci.yml)
+[![CI](https://github.com/sytbiu/upgrade-impact-mcp-/actions/workflows/ci.yml/badge.svg)](https://github.com/sytbiu/upgrade-impact-mcp-/actions/workflows/ci.yml)
+
+English | [简体中文](README.zh-CN.md)
 
 **Will upgrading this dependency break my Java code?** An [MCP](https://modelcontextprotocol.io) server that answers that question for your own project, not for the library in general.
 
@@ -77,7 +79,7 @@ The unit tests build two versions of a small library and a project compiled agai
 Requires Java 17 or newer.
 
 ```bash
-git clone https://github.com/sytbiu/upgrade-impact-mcp.git
+git clone https://github.com/sytbiu/upgrade-impact-mcp-.git upgrade-impact-mcp
 cd upgrade-impact-mcp
 mvn -B package
 # the server is target/upgrade-impact-mcp-0.1.0-SNAPSHOT.jar
